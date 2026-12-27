@@ -66,7 +66,7 @@ fictional demo data.</sub>
 
 **A published agent page:** one question box, then the resume
 
-![Agent page for a demo profile on a desktop and a phone: the headline Ask me anything above a question box, with the resume below](assets/plate-agent.png)
+![Agent page for a demo profile on a desktop and a phone: the headline Ask my resume above a question box, with the resume below](assets/plate-agent.png)
 
 <table>
   <tr>
