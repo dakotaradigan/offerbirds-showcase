@@ -28,13 +28,14 @@ resume, any hour of the day. Think of it as *Linktree for AI resume agents*.
   TODO(Dakota): the three claims below are the first thing a reader scans.
   They are a default drawn from facts already in this README. Replace them
   with the three you most want a hiring manager or early user to remember.
-  Keep each to a bold lead of 1-4 words plus one short line.
+  Keep each to a bold lead of 1-2 words plus one line of about 6 words:
+  the three columns must still fit side by side on a phone.
 -->
 <table>
   <tr>
-    <td width="33%" valign="top"><b>One link</b><br /><sub>Chat, a job-fit check, and the resume PDF, all at <code>yourname.offerbirds.com</code></sub></td>
-    <td width="33%" valign="top"><b>Grounded answers</b><br /><sub>The agent answers only from the published profile, and says so when something isn't there</sub></td>
-    <td width="33%" valign="top"><b>~800 automated tests</b><br /><sub>Tenant isolation, prompt injection, and accessibility checks, run in CI on every change</sub></td>
+    <td width="33%" valign="top"><b>One link</b><br /><sub>Chat, a job-fit check, and the resume PDF</sub></td>
+    <td width="33%" valign="top"><b>Grounded</b><br /><sub>Answers come only from the published profile</sub></td>
+    <td width="33%" valign="top"><b>~800 tests</b><br /><sub>Run in CI on every change</sub></td>
   </tr>
 </table>
 
