@@ -31,7 +31,7 @@ resume, any hour of the day. Think of it as *Linktree for AI resume agents*.
   Keep each to a bold lead of 1-2 words plus one line of about 6 words:
   the three columns must still fit side by side on a phone.
 -->
-<table>
+<table align="center">
   <tr>
     <td width="33%" valign="top"><b>One link</b><br /><sub>Chat, a job-fit check, and the resume PDF</sub></td>
     <td width="33%" valign="top"><b>Grounded</b><br /><sub>Answers come only from the published profile</sub></td>
