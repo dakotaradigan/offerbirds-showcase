@@ -64,9 +64,9 @@ fictional demo data.</sub>
 
 ![Landing page: hero with a sample agent](assets/plate-landing.png)
 
-**A published agent page,** on a desktop and on a phone
+**A published agent page:** one question box, then the resume
 
-![Agent page for a demo profile, shown in a desktop browser and on a phone](assets/plate-agent.png)
+![Agent page for a demo profile on a desktop and a phone: the headline Ask me anything above a question box, with the resume below](assets/plate-agent.png)
 
 <table>
   <tr>
