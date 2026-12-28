@@ -35,7 +35,7 @@ resume, any hour of the day. Think of it as *Linktree for AI resume agents*.
   <tr>
     <td width="33%" valign="top"><b>One link</b><br /><sub>Chat, a job-fit check, and the resume PDF</sub></td>
     <td width="33%" valign="top"><b>Grounded</b><br /><sub>Answers come only from the published profile</sub></td>
-    <td width="33%" valign="top"><b>~800 tests</b><br /><sub>Run in CI on every change</sub></td>
+    <td width="33%" valign="top"><b>1,000+ tests</b><br /><sub>Run in CI on every change</sub></td>
   </tr>
 </table>
 
@@ -214,7 +214,7 @@ vendor choices, and service topology are deliberately left out.
 
 **Engineering practices**
 
-- A test suite of roughly 800 automated tests, run in CI on every change.
+- A test suite of more than 1,000 automated tests, run in CI on every change.
   It includes tenant-isolation and cross-account leak tests, a
   prompt-injection suite, and browser-driven end-to-end runs at desktop
   and phone sizes with automated accessibility checks.
