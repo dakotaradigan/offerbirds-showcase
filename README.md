@@ -41,7 +41,7 @@ resume, any hour of the day. Think of it as *Linktree for AI resume agents*.
 
 ## How it works
 
-<img align="right" width="320" src="assets/product-demo.gif" alt="Animated demo of a recruiter chatting with a sample agent" />
+<img align="right" width="320" src="assets/product-demo.gif" alt="Animated demo: a sample agent page opens on its Ask my resume landing, a question opens the chat, and the agent answers" />
 
 1. **Upload.** Add a resume as a PDF, Word document, or pasted text. It is
    turned into a structured profile you review and edit. Nothing is
@@ -60,9 +60,9 @@ fictional demo data.</sub>
 
 ## Product tour
 
-**The landing page,** with a sample agent in the hero
+**The landing page,** with a sample agent page in the hero
 
-![Landing page: hero with a sample agent](assets/plate-landing.png)
+![Landing page: the hero holds a sample agent page, at rest on its Ask my resume landing](assets/plate-landing.png)
 
 **A published agent page:** one question box, then the resume
 
