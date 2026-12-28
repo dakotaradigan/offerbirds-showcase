@@ -71,13 +71,14 @@ fictional demo data.</sub>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/plate-dashboard.png" alt="Owner dashboard overview for a demo profile" width="100%" />
+      <img src="assets/plate-dashboard.png" alt="Owner dashboard overview for a demo profile: a greeting that sums up the last two weeks, the live page card with copy, visit and share buttons, and counts of visitors, chats and job-fit checks above a 14-day chart" width="100%" />
       <br />
-      <b>Owner dashboard.</b> Live status, share tools, the last 14 days of
-      activity, and what visitors actually asked.
+      <b>Owner dashboard.</b> Live status, share tools, and the last 14 days
+      of visitors, chats and job-fit checks. Below the chart: what visitors
+      actually asked.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/plate-look-and-feel.png" alt="Look and feel settings with theme and type presets" width="100%" />
+      <img src="assets/plate-look-and-feel.png" alt="Look and feel settings: eight page themes, four type styles, a hero size switch, and a live preview of the page" width="100%" />
       <br />
       <b>Look &amp; feel.</b> Page themes, type styles, and a live preview.
     </td>
