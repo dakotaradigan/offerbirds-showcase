@@ -1,16 +1,22 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/offerbirds-logo-white.svg" />
-    <img src="assets/offerbirds-logo.svg" alt="OfferBirds" width="360" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png" />
+    <img src="assets/hero-light.png" alt="OfferBirds. Your resume, ready to talk. A sample agent at riley.offerbirds.com is asked: Would Riley fit a hybrid role?" width="100%" />
   </picture>
-  <h3>Your resume, ready to talk.</h3>
-  <p><em>Your career agent. Always on.</em></p>
+  <p>
+    <a href="#how-it-works">How it works</a> ·
+    <a href="#product-tour">Product tour</a> ·
+    <a href="#why">Why</a> ·
+    <a href="#whats-in-the-product">Features</a> ·
+    <a href="#architecture-at-a-glance">Architecture</a> ·
+    <a href="#status">Status</a>
+  </p>
+  <p>
+    <sub>Designed and built by <a href="#my-role">Dakota Radigan</a> · Feature-complete prototype, preparing for launch</sub>
+    <br />
+    <sub>This repository is a product showcase. The production source code is maintained in a private repository and is not included here.</sub>
+  </p>
 </div>
-
----
-
-> **This repository is a product showcase. The production source code is
-> maintained in a private repository and is not included here.**
 
 **OfferBirds** turns a resume into a personal AI agent with its own link.
 Instead of sending a PDF into the void, you send
@@ -18,7 +24,75 @@ Instead of sending a PDF into the void, you send
 knows your background, check how well you fit a role, and download your
 resume, any hour of the day. Think of it as *Linktree for AI resume agents*.
 
-![Landing page: hero with a live sample agent](assets/landing-page.png)
+<!--
+  TODO(Dakota): the three claims below are the first thing a reader scans.
+  They are a default drawn from facts already in this README. Replace them
+  with the three you most want a hiring manager or early user to remember.
+  Keep each to a bold lead of 1-2 words plus one line of about 6 words:
+  the three columns must still fit side by side on a phone.
+-->
+<table align="center">
+  <tr>
+    <td width="33%" valign="top"><b>One link</b><br /><sub>Chat, a job-fit check, and the resume PDF</sub></td>
+    <td width="33%" valign="top"><b>Grounded</b><br /><sub>Answers come only from the published profile</sub></td>
+    <td width="33%" valign="top"><b>~800 tests</b><br /><sub>Run in CI on every change</sub></td>
+  </tr>
+</table>
+
+## How it works
+
+<img align="right" width="320" src="assets/product-demo.gif" alt="Animated demo of a recruiter chatting with a sample agent" />
+
+1. **Upload.** Add a resume as a PDF, Word document, or pasted text. It is
+   turned into a structured profile you review and edit. Nothing is
+   invented on your behalf. Then test your agent privately.
+2. **Publish.** Choose what to share, down to each job, project, and
+   section, pick your handle, and go live at your own address.
+3. **Share the link.** Send recruiters your link or add it to your resume.
+   They ask questions in plain language, paste a job description for a fit
+   check, and unlock your PDF with an access code you hand out.
+
+<sub>The animation is a scripted sample conversation from the landing page.
+All people, resumes, and conversations shown in this repository are
+fictional demo data.</sub>
+
+<br clear="right" />
+
+## Product tour
+
+**The landing page,** with a sample agent in the hero
+
+![Landing page: hero with a sample agent](assets/plate-landing.png)
+
+**A published agent page:** one question box, then the resume
+
+![Agent page for a demo profile on a desktop and a phone: the headline Ask my resume above a question box, with the resume below](assets/plate-agent.png)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/plate-dashboard.png" alt="Owner dashboard overview for a demo profile" width="100%" />
+      <br />
+      <b>Owner dashboard.</b> Live status, share tools, the last 14 days of
+      activity, and what visitors actually asked.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plate-look-and-feel.png" alt="Look and feel settings with theme and type presets" width="100%" />
+      <br />
+      <b>Look &amp; feel.</b> Page themes, type styles, and a live preview.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>More screens: “How it works” and “Our story”</summary>
+<br />
+
+![How it works: upload, publish, share the link](assets/plate-how-it-works.png)
+
+![Our story page](assets/plate-our-story.png)
+
+</details>
 
 ## Why
 
@@ -34,8 +108,6 @@ stays human, and the traditional resume still comes along.
 
 *Other professions have representatives. Why shouldn't you?*
 
-![Our story page](assets/our-story.png)
-
 ## Who it's for
 
 - **Job seekers** who want their experience to be explorable, not
@@ -45,48 +117,6 @@ stays human, and the traditional resume still comes along.
   How close is the match?") without scheduling a call.
 - **AI recruiting tools**, which can query the same agent through an open,
   machine-readable interface instead of parsing a PDF.
-
-## How it works
-
-![How it works: upload, publish, share the link](assets/how-it-works.png)
-
-1. **Upload.** Add a resume as a PDF, Word document, or pasted text. It is
-   turned into a structured profile you review and edit. Nothing is
-   invented on your behalf. Then test your agent privately.
-2. **Publish.** Choose what to share, down to each job, project, and
-   section, pick your handle, and go live at your own address.
-3. **Share the link.** Send recruiters your link or add it to your resume.
-   They ask questions in plain language, paste a job description for a fit
-   check, and unlock your PDF with an access code you hand out.
-
-## See it in action
-
-*All people, resumes, and conversations shown are fictional demo data.*
-
-**A scripted sample conversation** (from the landing page)
-
-<p align="center">
-  <img src="assets/product-demo.gif" alt="Animated demo of a recruiter chatting with a sample agent" width="480" />
-</p>
-
-**A published agent page**
-
-![Agent page for a demo profile](assets/agent-page.png)
-
-**On a phone**
-
-<p align="center">
-  <img src="assets/mobile-view.png" alt="Agent page on mobile" width="340" />
-</p>
-
-**Owner dashboard:** live status, share tools, the last 14 days of
-activity, and what visitors actually asked
-
-![Owner dashboard overview for a demo profile](assets/dashboard.png)
-
-**Look & feel:** page themes, type styles, and a live preview
-
-![Look and feel settings with theme and type presets](assets/look-and-feel.png)
 
 ## What's in the product
 
@@ -143,7 +173,7 @@ change before launch.
 
 ## Architecture at a glance
 
-![High-level architecture diagram](assets/architecture-overview.png)
+![High-level architecture diagram](assets/plate-architecture.png)
 
 Every user's agent page is served by the same stateless application, which
 can run as many identical instances as traffic needs. A request to
@@ -225,8 +255,3 @@ Copyright © 2026 Dakota Radigan. All rights reserved. The OfferBirds
 product, name, bird mark, documentation, and media in this repository are
 proprietary. No source-code license is granted. See
 [NOTICE.md](NOTICE.md).
-
----
-
-*This repository is a product showcase. The production source code is
-maintained in a private repository and is not included here.*
