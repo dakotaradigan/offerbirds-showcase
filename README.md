@@ -12,7 +12,7 @@
     <a href="#status">Status</a>
   </p>
   <p>
-    <sub>Designed and built by <a href="#my-role">Dakota Radigan</a> · Feature-complete prototype, preparing for launch</sub>
+    <sub>Designed and built by <a href="#my-role">Dakota Radigan</a> · Live, invite only</sub>
     <br />
     <sub>This repository is a product showcase. The production source code is maintained in a private repository and is not included here.</sub>
   </p>
@@ -163,14 +163,14 @@ surprise bill and requests simply pause when a limit is reached.
 
 ## Planned pricing
 
-These plans are shown on the site. They are not yet available and may
-change before launch.
+These plans are shown on the site. OfferBirds is invite only for now, and
+paid plans are not yet available. They may change.
 
 | Plan | Price | Highlights |
 |---|---|---|
 | **Free** | $0 | Your agent at your own link, recruiter chat and a daily fit check with daily limits |
 | **Hosted** | $20 / month | Higher limits, see every question recruiters asked, PDF behind your access code, no badge |
-| **Agent** *(in development)* | $39 / month | Your agent talks to recruiters' agents: agent-to-agent interviews, alerts when a company engages, your own domain |
+| **Agent** *(coming soon)* | $39 / month | Your agent talks to recruiters' agents: agent-to-agent interviews, alerts when a company engages, your own domain |
 
 ## Architecture at a glance
 
@@ -234,14 +234,13 @@ Implementation details are proprietary and live in the private repository.
 
 ## Status
 
-🚧 **Feature-complete prototype, preparing for launch.** Onboarding,
-publishing, streamed agent chat, fit analysis, PDF, and the AI-tool
-interface all work end to end. The current milestone is production
-readiness: hosting, monitoring, and launch hardening. It is not yet
-publicly available.
+**Live, invite only.** OfferBirds runs in production at
+[offerbirds.com](https://offerbirds.com). Onboarding, publishing, streamed
+agent chat, fit analysis, PDF, and the AI-tool interface all work end to
+end. New accounts are by invitation for now.
 
-- **Live product:** _coming soon_ at `https://offerbirds.com`
-- **Early access / contact:** [dakotaradigan@gmail.com](mailto:dakotaradigan@gmail.com)
+- **Live product:** [offerbirds.com](https://offerbirds.com)
+- **Invites / contact:** [dakotaradigan@gmail.com](mailto:dakotaradigan@gmail.com)
 
 ## My role
 
