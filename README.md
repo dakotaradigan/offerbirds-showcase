@@ -253,7 +253,7 @@ stays human, and the traditional resume still comes along.
 - **Personality:** choose how your agent talks, and optionally add
   interview-style context (working style, how you handle pressure) it can
   draw on when asked
-- **Look & feel:** five page themes, four type styles, and a custom
+- **Look & feel:** eight page themes, four type styles, and a custom
   accent color, with a live preview before you save
 - Activity view of what visitors asked. Visitors are anonymous: no
   visitor accounts, no tracking pixels.
@@ -341,8 +341,8 @@ vendor choices, and service topology are deliberately left out.
   prompt-injection suite, and browser-driven end-to-end runs at desktop
   and phone sizes with automated accessibility checks.
 - A golden-set evaluation harness: synthetic resumes, chat questions, and
-  job descriptions with pass/fail thresholds, replayed in CI so answer
-  quality can't silently regress
+  job descriptions with pass/fail thresholds, built to replay recorded
+  answers in CI so answer quality can't silently regress
 - Security scanning in CI: dependency audits, static analysis, secret
   scanning, and container image scanning
 - Operational readiness work: failure-injection testing, runbooks,
