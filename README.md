@@ -6,6 +6,7 @@
   <p>
     <a href="#how-it-works">How it works</a> ·
     <a href="#product-tour">Product tour</a> ·
+    <a href="#evals">Evals</a> ·
     <a href="#why">Why</a> ·
     <a href="#whats-in-the-product">Features</a> ·
     <a href="#architecture-at-a-glance">Architecture</a> ·
@@ -95,6 +96,124 @@ fictional demo data.</sub>
 
 </details>
 
+## Evals
+
+**An owner can test their own agent the way an AI team would.** Inside
+*Test your bird*, they run the questions recruiters ask, grade every
+answer, and turn those grades into fixes and into checks that keep
+running. It is error analysis without the jargon: read real answers, say
+what went wrong, group the failures, fix each cause, then measure again.
+
+![Evals at the re-test step: the answers that missed are asked again, the score moves from 7 of 12 to 12 of 12, and one answer is shown before and after its fix](assets/plate-evals.png)
+
+**A full review has six steps**
+
+1. **Questions.** Ten that recruiters ask everyone, plus what this page's
+   visitors really asked, plus the owner's own.
+2. **Grade.** Good or needs work, with a note in plain words.
+3. **Causes.** The notes are sorted into causes, such as a missing fact or
+   an answer that runs long. The owner can move any answer.
+4. **Fixes.** One for each cause: a fact in the owner's own words, or an
+   answer rule picked from a fixed list.
+5. **Re-test.** The answers that missed are asked again against the draft
+   and shown before and after. Nothing is live until the owner publishes.
+6. **Standards.** Each cause becomes a standing check. Each night it
+   grades real visitor conversations and marks the misses.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-grade.png" alt="Grade step: asked When could they start?, the agent says it has no start date. The owner marks the answer Needs work, writes I can start 3 weeks after an offer, and tags it Didn't answer" width="100%" />
+      <br />
+      <b>Grade.</b> The agent had no start date, and it did not guess. The
+      owner marks the answer and writes the fact as a note.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-causes.png" alt="Causes step: five misses sorted into four causes. The first cause, No answer on file, holds two answers with the owner's notes and a menu to move each one" width="100%" />
+      <br />
+      <b>Causes.</b> Five misses become four causes. That answer lands in
+      <i>No answer on file</i>, with its note.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-fixes.png" alt="Fixes step: the first fix adds two missing facts, filled in from the owner's notes. The second is an answer rule with a choice of three, four or five sentences" width="100%" />
+      <br />
+      <b>Fixes.</b> The note becomes a fact, in the owner's words. Rules
+      are presets. No one has to write a prompt.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-standards.png" alt="Standards step: four standards, one for each cause. The first is checked by a separate AI and shows its test on the owner's 17 graded answers: both misses caught, one false alarm for the owner to settle. The second counts sentences and needs no AI" width="100%" />
+      <br />
+      <b>Standards.</b> Each check is first run over the answers the owner
+      graded. Where the check and the owner disagree, the owner decides.
+    </td>
+  </tr>
+</table>
+
+**How a standard is built**
+
+- **The owner's grades are the test.** Before a standard turns on, it runs
+  over every answer the owner graded. The screen reports the misses it
+  caught and the false alarms it raised.
+- **A judge only where judgment is needed.** Answer length is a sentence
+  count. Pay numbers are a pattern match. A separate AI judge reads the
+  rest, such as whether a claim is backed by the profile. Its worked
+  examples are the owner's own graded answers.
+- **Standards grade. They never steer.** A standard cannot change what the
+  agent says. Only a fix the owner published can.
+- **Bounded cost.** Reviews draw on a daily allowance of test turns, and
+  the nightly check has its own caps.
+
+**Short on time?** The quick tune-up asks eight of the standard questions,
+checks the answers with rules alone, asks the owner four short questions,
+and sets up the changes to read and publish.
+
+<details>
+<summary>More Evals screens: the question set, the quick tune-up, and the nightly check</summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-questions.png" alt="Questions step: ten standard recruiter questions, three questions this page's visitors asked in the last 30 days, one answer flagged before, and one question the owner added" width="100%" />
+      <br />
+      <b>The question set.</b> Standard questions, real visitor questions,
+      answers flagged before, and the owner's own.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-nightly.png" alt="Evals home after a review: five rules and facts in place, four standards checked each night, and the last seven days: 12 answers checked, 2 missed a standard" width="100%" />
+      <br />
+      <b>After a review.</b> The rules and facts in place, the standards,
+      and what the nightly check found in the last seven days.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-tune-check.png" alt="Quick tune-up, first step: the agent handled 3 of 8 questions. Two answers ran long, one quoted a pay number, and two had no answer" width="100%" />
+      <br />
+      <b>Quick tune-up: the check.</b> Eight questions, sorted by rule:
+      answered, ran long, quoted a number, or no answer.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plate-evals-tune-changes.png" alt="Quick tune-up, third step: four changes built from the owner's answers, two facts and two answer rules, each with its own switch" width="100%" />
+      <br />
+      <b>Quick tune-up: the changes.</b> Four short answers become two
+      facts and two rules. Each has its own switch.
+    </td>
+  </tr>
+</table>
+
+![Activity: a visitor asked whether Riley uses Figma. The conversation is marked Missed a standard, and the open conversation names the standard: Gives a direct answer when my profile has the facts](assets/plate-evals-activity.png)
+
+**The nightly check, in Activity.** A conversation that misses a standard
+is marked, and the standard is named beside the answer.
+
+</details>
+
+<sub>The Evals screens show the product running with a demo profile. The
+agent's answers in them are scripted samples.</sub>
+
 ## Why
 
 **Hiring has changed. The resume hasn't.** Candidates use AI to write
@@ -128,6 +247,9 @@ stays human, and the traditional resume still comes along.
   the chat, and the PDF.
 - **Test your bird:** a private chat with your draft agent. Ask it what a
   skeptical recruiter would, and flag answers that miss.
+- **Evals:** a quick tune-up or a full graded review of your agent's
+  answers, with fixes you approve and standards that check real
+  conversations each night. See [Evals](#evals).
 - **Personality:** choose how your agent talks, and optionally add
   interview-style context (working style, how you handle pressure) it can
   draw on when asked
